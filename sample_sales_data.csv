@@ -1,0 +1,31 @@
+Order Date,Product,Category,Region,Channel,Quantity,Unit Price,Revenue
+2025-01-03,Laptop Pro 14,Electronics,North,Online,6,1200,7200
+2025-01-05,Wireless Mouse,Accessories,South,Retail,20,25,500
+2025-01-09,Office Chair,Furniture,East,Corporate,5,180,900
+2025-01-12,Monitor 27,Electronics,West,Online,8,290,2320
+2025-01-18,Notebook Pack,Stationery,North,Retail,30,12,360
+2025-02-02,Laptop Pro 14,Electronics,South,Corporate,4,1200,4800
+2025-02-06,Desk Lamp,Furniture,East,Online,10,45,450
+2025-02-11,Wireless Mouse,Accessories,West,Online,18,25,450
+2025-02-17,Printer Ink,Accessories,North,Retail,15,35,525
+2025-02-25,Office Chair,Furniture,South,Corporate,7,180,1260
+2025-03-03,Monitor 27,Electronics,East,Online,11,290,3190
+2025-03-07,Notebook Pack,Stationery,West,Retail,40,12,480
+2025-03-11,Laptop Pro 14,Electronics,North,Corporate,5,1200,6000
+2025-03-19,Desk Lamp,Furniture,South,Online,14,45,630
+2025-03-27,Printer Ink,Accessories,East,Retail,17,35,595
+2025-04-04,Office Chair,Furniture,West,Corporate,6,180,1080
+2025-04-09,Monitor 27,Electronics,North,Online,10,290,2900
+2025-04-15,Notebook Pack,Stationery,South,Retail,38,12,456
+2025-04-21,Wireless Mouse,Accessories,East,Online,22,25,550
+2025-04-28,Laptop Pro 14,Electronics,West,Corporate,6,1200,7200
+2025-05-02,Desk Lamp,Furniture,North,Online,16,45,720
+2025-05-10,Printer Ink,Accessories,South,Retail,20,35,700
+2025-05-14,Monitor 27,Electronics,East,Corporate,9,290,2610
+2025-05-20,Office Chair,Furniture,North,Retail,8,180,1440
+2025-06-01,Laptop Pro 14,Electronics,South,Online,7,1200,8400
+2025-06-05,Wireless Mouse,Accessories,West,Retail,24,25,600
+2025-06-12,Notebook Pack,Stationery,East,Corporate,45,12,540
+2025-06-19,Desk Lamp,Furniture,South,Online,13,45,585
+2025-06-25,Printer Ink,Accessories,North,Retail,19,35,665
+2025-06-30,Monitor 27,Electronics,West,Corporate,10,290,2900
